@@ -1,1 +1,1 @@
-#### Deep learning- Inception, early advancements and more..
+Deep learning- Inception, early advancements and more..
